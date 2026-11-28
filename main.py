@@ -22,3 +22,4 @@ if __name__ == "__main__":
 def demo_square():
     x = 4
     print("%d 的平方是 %d" % (x, x * x))
+# 这是一个新的上传测试

@@ -17,3 +17,8 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+# 新增的平方计算演示
+def demo_square():
+    x = 4
+    print("%d 的平方是 %d" % (x, x * x))
